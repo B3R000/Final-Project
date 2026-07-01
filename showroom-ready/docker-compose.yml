@@ -1,0 +1,9 @@
+﻿services:
+  mercedes-workshop:
+    build: .
+    container_name: mercedes-workshop
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
